@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug arquivo atual (digitar no terminal)",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}.out",
+            "args": [],
+            "cwd": "${fileDirname}",
+            "terminal": "integrated",
+            "preLaunchTask": "build active file (debug)"
+        },
+        {
+            "name": "Debug arquivo atual (stdin de input.txt)",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}.out",
+            "args": [],
+            "cwd": "${fileDirname}",
+            "terminal": "integrated",
+            "stdio": ["${fileDirname}/input.txt", null, null],
+            "preLaunchTask": "build active file (debug)"
+        }
+    ]
+}
